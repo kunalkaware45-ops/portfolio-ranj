@@ -363,33 +363,3 @@ section{
 }
 
 
-@media (max-width: 768px) {
-  .header { padding: 2rem 5%; }
-  #menu-icon { display: block; cursor: pointer; }
-  .gradient-btn { display: none; }
-  .navbar {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 1rem 5%;
-    background: var(--bg-color);
-  }
-  .navbar.active { display: block; }
-  .navbar a { display: block; margin: 2rem 0; text-align: center; }
-
-  section { padding: 10rem 5% 5rem; }
-  .home, .about { flex-direction: column; gap: 4rem; }
-  .home-img { order: -1; }
-  .home-img img, .about-img img { width: 60vw; }
-  .home-content { align-items: center; text-align: center; }
-  .home-content h1 { font-size: 5rem; }
-  .home-content h3 { font-size: 3rem; }
-  .home-content p, .about-content p { font-size: 1.8rem; }
-  .about-content { text-align: center; }
-  .about-content h2, .heading { font-size: 5rem; text-align: center; }
-  .services-container, .projects-box { grid-template-columns: 1fr; }
-  .service-box { height: auto; }
-  .project-card img { max-width: 100%; }
-}
