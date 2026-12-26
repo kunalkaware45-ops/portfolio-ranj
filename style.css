@@ -405,7 +405,7 @@ section{
     section {
         padding: 10rem 5%;
     }
-
+    
     .home {
         gap: 2rem;
         flex-direction: row;
@@ -438,5 +438,8 @@ section{
     .home-img img {
         width: 100%;
     }
+    .navbar a[href="#Contact"] {
+    display: none;
+}
 
 }
