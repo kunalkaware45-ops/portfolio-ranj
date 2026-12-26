@@ -441,11 +441,31 @@ section{
     /* Prevent horizontal scrolling on mobile */
 html, body {
     width: 100%;
-    overflow-x: hidden;
+    
 }
 
-* {
+.about-img {
+    width: 40%;
+    flex-shrink: 0;
+}
+
+.about-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.projects-box {
+    grid-template-columns: 1fr;
+    width: 100%;
+}
+
+.project-card {
+    width: 100%;
     max-width: 100%;
 }
 
+.project-card img {
+    max-width: 100%;
+    height: auto;
+}
 }
