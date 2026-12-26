@@ -364,3 +364,18 @@ section{
 
 
 /*note*/
+@media screen and (max-width: 768px) {
+  .navbar {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar a {
+    margin-left: 0;
+    white-space: nowrap;
+    font-size: 12px;
+}
+}
