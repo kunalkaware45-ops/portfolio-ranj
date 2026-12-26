@@ -363,3 +363,13 @@ section{
 }
 
 
+/* MOBILE RESPONSIVENESS */
+@media screen and (max-width: 768px) {
+.header {
+        padding: 2rem 5%;
+    }
+
+    .navbar a {
+        margin-left: 1rem;
+    }
+}
