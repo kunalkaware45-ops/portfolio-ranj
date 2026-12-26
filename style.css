@@ -438,8 +438,6 @@ section{
     .home-img img {
         width: 100%;
     }
-    .navbar a[href="#Contact"] {
-    display: none;
-}
+    
 
 }
