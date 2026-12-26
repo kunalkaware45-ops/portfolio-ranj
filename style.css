@@ -364,18 +364,40 @@ section{
 
 
 /*note*/
+/* Mobile Navbar */
 @media screen and (max-width: 768px) {
-  .navbar {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    align-items: center;
-    gap: 10px;
-}
 
-.navbar a {
-    margin-left: 0;
-    white-space: nowrap;
-    font-size: 12px;
-}
+    .header {
+        padding: 1.5rem 3%;
+        gap: 8px;
+    }
+
+    .logo {
+        font-size: 2rem;
+        flex-shrink: 0;
+    }
+
+    .navbar {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .navbar a {
+        margin-left: 0;
+        font-size: 1.4rem;
+        white-space: nowrap;
+    }
+
+    .gradient-btn {
+        font-size: 1.2rem;
+        padding: 0.7rem 1rem;
+        flex-shrink: 0;
+    }
+
 }
