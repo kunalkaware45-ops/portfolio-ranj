@@ -363,20 +363,3 @@ section{
 }
 
 
-@media (max-width: 768px) {
-  .header { padding: 2rem 5%; }
-  #menu-icon { display: block; cursor: pointer; }
-  .gradient-btn { display: none; }
-
-  .navbar {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 1rem 5%;
-    background: var(--bg-color);
-  }
-  .navbar.active { display: block; }
-  .navbar a { display: block; margin: 2rem 0; text-align: center; }
-}
